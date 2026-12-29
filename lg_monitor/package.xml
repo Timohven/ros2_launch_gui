@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>lg_monitor</name>
+  <version>0.1.0</version>
+  <description>lg_monitor</description>
+  <maintainer email="user@example.com">user</maintainer>
+  <license>Apache-2.0</license>
+  <depend>rclrs</depend>
+  <depend>lg_interfaces</depend>
+  <export><build_type>ament_cargo</build_type></export>
+</package>

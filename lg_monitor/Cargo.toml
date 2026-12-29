@@ -1,0 +1,9 @@
+[package]
+name = "lg_monitor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rclrs = "0.8"
+ros-env = "0.3"
+
